@@ -1,7 +1,8 @@
 #Meta-données
 ## Composition de l'équipe
 
-## Lien vers Miro
+## Liens
+### vers Miro
 
 ## Mots-clés
 
