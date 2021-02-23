@@ -3,8 +3,10 @@
 
 ## Liens
 ### vers Miro
+### tt autre
 
 ## Mots-clés
+3 catégories: locatif , technologie(s), younameit 
 
 # 3 concepts
 
