@@ -1,4 +1,4 @@
-#Meta-données
+# Meta-données
 ## Composition de l'équipe
 
 ## Liens
