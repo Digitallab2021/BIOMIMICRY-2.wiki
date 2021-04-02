@@ -4,14 +4,63 @@
 
 
 ## Projets
-* 
-* Groupe 2
-* Groupe 3
-* Groupe 4
-* Groupe 5
-* Groupe 6
-* Groupe 7
-* Groupe 8
-* Groupe 9
-* Groupe 10
 
+### Groupe 1 : Manon, Tanguy, Aurore, Lea, Angela
+
+Miro : 
+
+<hr/>
+
+### Groupe 2 : Eliot, Kelly, Luna, Pauline, Nathan
+
+Miro : 
+
+<hr/>
+
+### Groupe 3 : Noemie, Louis, Thibault, Samuel
+
+Miro : 
+
+<hr/>
+
+### Groupe 4 : Pierre-Damien, Yanis, Julie
+
+Miro : 
+
+<hr/>
+
+### Groupe 5 : Christophe, Clara, Ronan, Guillaume, Marin
+
+Miro : 
+
+<hr/>
+
+### Groupe 6 : Maud, Robin, Aurelien, Remy, Paul-Emile
+
+Miro : 
+
+<hr/>
+
+### Groupe 7 : Raphael, Hugo B, Arslan, Jean-Philipe, Louise
+
+Miro : https://miro.com/app/board/o9J_lTHCr_I=/
+
+<hr/>
+
+### Groupe 8 : Zoe, Prune, Charles, Emmy, Yuxiang
+
+Miro : 
+
+<hr/>
+
+### Groupe 9 : Simon, Paul, Marie, Maelle, Romane
+
+Miro : 
+
+<hr/>
+
+### Groupe 10 : Malo, Romain, Maxime, Alan, Corentin
+
+Miro : 
+
+<hr/>
