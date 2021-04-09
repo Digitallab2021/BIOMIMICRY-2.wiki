@@ -13,13 +13,17 @@ Miro :
 
 ### Groupe 2 : Eliot, Kelly, Luna, Pauline, Nathan
 
-Miro : 
+Notion : https://www.notion.so/elliotchevalier/Module-d-exploration-b68faf2a99ab44889e1110eeed91f678
+
+Miro (archivé) : https://miro.com/welcomeonboard/shgGVOE37sPXqgCF2brEC3ndffmVK3HHd2pHWW16Y0yaG9O79IUNBswkeUVPtclF 
+
+
 
 <hr/>
 
 ### Groupe 3 : Noemie, Louis, Thibault, Samuel
 
-Miro : 
+Miro : https://miro.com/app/board/o9J_lTUwUag=/
 
 <hr/>
 
