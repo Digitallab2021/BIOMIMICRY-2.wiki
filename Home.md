@@ -40,7 +40,7 @@ Miro :
 
 ### Groupe 6 : Maud, Robin, Aurelien, Rémi, Paul-Emile
 
-Miro : 
+Miro : https://www.notion.so/Biomimi-774f803cbb3f42b3bc95f7890afffc3a
 
 <hr/>
 
