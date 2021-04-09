@@ -27,7 +27,8 @@ Eric: penser aux conditions d'humidité & light exposure
 
 ## concept 3
 Walking on the platform triggers whale songs just like an accordion. The closer to the edge, the louder the system, by using nature noise (whales, amplifying the water noise, )
-It also lights up at night 
+It also lights up at night .
+Eric: there are some whales off the French coast (cachalot, dolphins). What's the linkg between this kind of animals and this location.
 
 
 # diary 20200409
