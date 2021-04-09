@@ -16,7 +16,9 @@
 
 Theatre Dock . LED  underwater & in open air to attract different wildlife
 Board that explain what's to be observed.
+
 Eric: nighttime insects are attracted by light. => between red and purple scale
+
 Hint: build a quick mockup. white light + Lee filters. => fournisseur la-bs.com
 https://la-bs.com/Article.aspx?fam1=Q6F&fam2=T61&fam3=V28&Texte=couleur.htm&lang=fr&Depot=,&Col=TPB&Z_CON_OU_FILTRE_COLORIS=1VIO00&facette=1# 
 
