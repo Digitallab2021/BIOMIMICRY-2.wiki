@@ -39,7 +39,7 @@ Miro :
 
 <hr/>
 
-### Groupe 6 : Maud, Robin, Aurelien, Remy, Paul-Emile
+### Groupe 6 : Maud, Robin, Aurelien, Rémi, Paul-Emile
 
 Miro : 
 
