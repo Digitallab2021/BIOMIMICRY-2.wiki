@@ -7,7 +7,7 @@
 
 ### Groupe 1 : Manon, Tanguy, Aurore, Lea, Angela
 
-Miro : 
+Miro : https://miro.com/welcomeonboard/Tjkbc3OraSfH8WqE2Dlwx0aLdvohC065iZ1RW7DZqq8Qn5ySmhq8O3L4DBBK9OVs
 
 <hr/>
 
@@ -16,7 +16,6 @@ Miro :
 Notion : https://www.notion.so/elliotchevalier/Module-d-exploration-b68faf2a99ab44889e1110eeed91f678
 
 Miro (archivé) : https://miro.com/welcomeonboard/shgGVOE37sPXqgCF2brEC3ndffmVK3HHd2pHWW16Y0yaG9O79IUNBswkeUVPtclF 
-
 
 
 <hr/>
@@ -53,7 +52,7 @@ Miro : https://miro.com/app/board/o9J_lTHCr_I=/
 
 ### Groupe 8 : Zoe, Prune, Charles, Emmy, Yuxiang
 
-Miro : 
+Google Drive : https://drive.google.com/drive/folders/1UtcvRFLtvy6ilQ_WmOGvon-2WyW3JkvJ?usp=sharing
 
 <hr/>
 
