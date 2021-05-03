@@ -63,4 +63,4 @@ Google Drive : https://drive.google.com/drive/folders/1UtcvRFLtvy6ilQ_WmOGvon-2W
 
 ### Groupe 12 : Duaa, Julien, Clement, Cheng  
 
-Miro : https://miro.com/welcomeonboard/cEYlyWevGPwDhZTATc24AcnSH7kPttsxY7YE5xK3bbrqhWNKpuDOD7fdnH0by11W
+Miro : https://miro.com/app/board/o9J_lL5U3ag=/
