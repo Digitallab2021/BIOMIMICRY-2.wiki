@@ -11,7 +11,7 @@ Miro : https://miro.com/welcomeonboard/Tjkbc3OraSfH8WqE2Dlwx0aLdvohC065iZ1RW7DZq
 
 <hr/>
 
-### Groupe 2 : Eliot, Kelly, Luna, Pauline, Nathan
+### Groupe 2 : Eliot, Kelly, Luna, Pauline, Nathan, Simon, Paul, Marie, Maelle, Romane
 
 Notion : https://www.notion.so/Biomimicry-ab409841f04f4303880269be1ba98db3
 
@@ -32,7 +32,7 @@ Google Drive : https://drive.google.com/drive/folders/1iTXK_h5qieSLLkq3d72V54OaD
 
 <hr/>
 
-### Groupe 5 : Christophe, Clara, Ronan, Guillaume, Marin
+### Groupe 5 : Christophe, Clara, Ronan, Guillaume, Marin, Malo, Romain, Maxime, Alan, Corentin
 
 Miro : 
 
@@ -53,17 +53,3 @@ Miro : https://miro.com/app/board/o9J_lTHCr_I=/
 ### Groupe 8 : Zoe, Prune, Charles, Emmy, Yuxiang
 
 Google Drive : https://drive.google.com/drive/folders/1UtcvRFLtvy6ilQ_WmOGvon-2WyW3JkvJ?usp=sharing
-
-<hr/>
-
-### Groupe 9 : Simon, Paul, Marie, Maelle, Romane
-
-Miro : https://miro.com/welcomeonboard/rVbrm3WtkB6qVkQvC2XcdSQbk0e8XubXOnHME0S18BefiuGvIdsZ3p0YuGZSFBPy
-
-<hr/>
-
-### Groupe 10 : Malo, Romain, Maxime, Alan, Corentin
-
-Miro : 
-
-<hr/>
