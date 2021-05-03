@@ -13,7 +13,7 @@ Miro : https://miro.com/welcomeonboard/Tjkbc3OraSfH8WqE2Dlwx0aLdvohC065iZ1RW7DZq
 
 ### Groupe 2 : Eliot, Kelly, Luna, Pauline, Nathan
 
-Notion : https://www.notion.so/elliotchevalier/Module-d-exploration-b68faf2a99ab44889e1110eeed91f678
+Notion : https://www.notion.so/Biomimicry-ab409841f04f4303880269be1ba98db3
 
 Miro (archivé) : https://miro.com/welcomeonboard/shgGVOE37sPXqgCF2brEC3ndffmVK3HHd2pHWW16Y0yaG9O79IUNBswkeUVPtclF 
 
