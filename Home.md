@@ -34,7 +34,7 @@ Google Drive : https://drive.google.com/drive/folders/1iTXK_h5qieSLLkq3d72V54OaD
 
 ### Groupe 5 : Christophe, Clara, Ronan, Guillaume, Marin, Malo, Romain, Maxime, Alan, Corentin
 
-Miro : 
+Figma : https://www.figma.com/file/GioOBsYW9mizkj0ZSL2Ocn/Biomimicry?node-id=204%3A528
 
 <hr/>
 
@@ -61,4 +61,6 @@ Google Drive : https://drive.google.com/drive/folders/1UtcvRFLtvy6ilQ_WmOGvon-2W
 
 <hr/>
 
-### Groupe 12 : Duaa, Julien, Clement, Cheng
+### Groupe 12 : Duaa, Julien, Clement, Cheng  
+
+Miro : https://miro.com/welcomeonboard/cEYlyWevGPwDhZTATc24AcnSH7kPttsxY7YE5xK3bbrqhWNKpuDOD7fdnH0by11W
