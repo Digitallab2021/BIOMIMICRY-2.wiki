@@ -53,3 +53,12 @@ Miro : https://miro.com/app/board/o9J_lTHCr_I=/
 ### Groupe 8 : Zoe, Prune, Charles, Emmy, Yuxiang
 
 Google Drive : https://drive.google.com/drive/folders/1UtcvRFLtvy6ilQ_WmOGvon-2WyW3JkvJ?usp=sharing
+
+<hr/>
+
+### Groupe 11 : Yassine, Loic, Aman, Yingjun
+
+
+<hr/>
+
+### Groupe 12 : Duaa, Julien, Clement, Cheng
